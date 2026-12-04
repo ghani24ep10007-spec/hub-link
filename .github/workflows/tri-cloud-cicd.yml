@@ -1,0 +1,26 @@
+name: Tri-Cloud Dynamic CI/CD (Vercel + Cloudflare Pages)
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+jobs:
+  validate-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: |
+          if [ -f api/app.js ]; then node --check api/app.js; fi
+          if [ -f functions/api/app.js ]; then node --check functions/api/app.js; fi
+      - name: Deploy Cloudflare Pages
+        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=hub-link --branch=main
+      - name: Deploy Vercel Production
+        if: ${{ secrets.VERCEL_TOKEN != '' }}
+        run: npx vercel deploy --prod --yes --token=${{ secrets.VERCEL_TOKEN }}

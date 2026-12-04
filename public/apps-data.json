@@ -1,0 +1,233 @@
+[
+    {
+        "Kode":  "aset",
+        "Nama":  "SIM-ASET UNUGHA \u0026 WebCraft",
+        "Klaster":  "Bisnis \u0026 Kampus",
+        "URL":  "https://app.syifanur.my.id/",
+        "Mirror":  "https://ghani-jasa-secsion.vercel.app/",
+        "Status":  "OFFLINE/DNS",
+        "LatensiMs":  3707,
+        "Stack":  "React + Vite + Supabase + Vercel",
+        "Folder":  "E:\\Server\\Projects\\sim-aset-unugha"
+    },
+    {
+        "Kode":  "jasa-v",
+        "Nama":  "Ghani Jasa Secsion (Vercel)",
+        "Klaster":  "Bisnis \u0026 Kampus",
+        "URL":  "https://ghani-jasa-secsion.vercel.app/",
+        "Mirror":  "https://app.syifanur.my.id/",
+        "Status":  "OK 200",
+        "LatensiMs":  825,
+        "Stack":  "Vercel Production",
+        "Folder":  "E:\\Server\\Projects\\sim-aset-unugha"
+    },
+    {
+        "Kode":  "jasa",
+        "Nama":  "Ghani Jasa Secsion (GitHub)",
+        "Klaster":  "Bisnis \u0026 Kampus",
+        "URL":  "https://ghanisyifanur-analisis.github.io/ghani-jasa-secsion/",
+        "Mirror":  "https://github.com/ghanisyifanur-analisis",
+        "Status":  "OK 308",
+        "LatensiMs":  3384,
+        "Stack":  "GitHub Pages",
+        "Folder":  "E:\\Server\\Projects\\ghani-jasa-secsion"
+    },
+    {
+        "Kode":  "smkype",
+        "Nama":  "Portal SMK YPE Sampang",
+        "Klaster":  "Bisnis \u0026 Kampus",
+        "URL":  "https://smkype.abifernterm.my.id/",
+        "Mirror":  "https://smkype-webapp.vercel.app/",
+        "Status":  "OFFLINE/DNS",
+        "LatensiMs":  29,
+        "Stack":  "Vercel Serverless SPMB \u0026 2FA",
+        "Folder":  "E:\\Server\\Projects\\smkype-webapp"
+    },
+    {
+        "Kode":  "kasir",
+        "Nama":  "Kasir UMKM POS",
+        "Klaster":  "Bisnis \u0026 Kampus",
+        "URL":  "https://kasir.syifanur.my.id/",
+        "Mirror":  "https://kasir-umkm.pages.dev/",
+        "Status":  "OK 200",
+        "LatensiMs":  1796,
+        "Stack":  "Cloudflare Pages SPA",
+        "Folder":  "E:\\Server\\Projects\\kasir-umkm"
+    },
+    {
+        "Kode":  "invoice",
+        "Nama":  "Invoice Pro PDF Generator",
+        "Klaster":  "Bisnis \u0026 Kampus",
+        "URL":  "https://invoice.syifanur.my.id/",
+        "Mirror":  "https://invoice-pro.pages.dev/",
+        "Status":  "OK 200",
+        "LatensiMs":  1420,
+        "Stack":  "Cloudflare Pages",
+        "Folder":  "E:\\Server\\Projects\\invoice-pro"
+    },
+    {
+        "Kode":  "promo",
+        "Nama":  "Promo Industri Portal",
+        "Klaster":  "Bisnis \u0026 Kampus",
+        "URL":  "https://promo-industri.pages.dev/",
+        "Mirror":  "https://app.syifanur.my.id/",
+        "Status":  "OK 200",
+        "LatensiMs":  1378,
+        "Stack":  "Cloudflare Pages",
+        "Folder":  "E:\\Server\\Projects\\promo-industri"
+    },
+    {
+        "Kode":  "global",
+        "Nama":  "Global Intel v5 + Visual Eksekutif",
+        "Klaster":  "Data \u0026 Intelijen",
+        "URL":  "https://global-intel-webapp.vercel.app/",
+        "Mirror":  "https://global.abifernterm.my.id/",
+        "Status":  "OK 200",
+        "LatensiMs":  429,
+        "Stack":  "Vercel Node 22 + Chart.js + UN/IMF",
+        "Folder":  "E:\\Server\\Projects\\global-intel-webapp"
+    },
+    {
+        "Kode":  "kaggle",
+        "Nama":  "Data Science Kaggle Hub",
+        "Klaster":  "Data \u0026 Intelijen",
+        "URL":  "https://ds-kaggle.pages.dev/",
+        "Mirror":  "https://www.kaggle.com/",
+        "Status":  "OK 200",
+        "LatensiMs":  1028,
+        "Stack":  "Cloudflare Pages + API",
+        "Folder":  "E:\\Server\\Projects\\ds-kaggle"
+    },
+    {
+        "Kode":  "sinta-web",
+        "Nama":  "Riset SINTA Hub",
+        "Klaster":  "Data \u0026 Intelijen",
+        "URL":  "https://riset-sinta.pages.dev/",
+        "Mirror":  "",
+        "Status":  "OK 200",
+        "LatensiMs":  986,
+        "Stack":  "Cloudflare Pages",
+        "Folder":  "E:\\Server\\Projects\\riset-sinta"
+    },
+    {
+        "Kode":  "pms",
+        "Nama":  "Buku PMS (Project Management)",
+        "Klaster":  "Data \u0026 Intelijen",
+        "URL":  "https://buku-pms.pages.dev/",
+        "Mirror":  "",
+        "Status":  "OK 200",
+        "LatensiMs":  492,
+        "Stack":  "Cloudflare Pages",
+        "Folder":  "E:\\Server\\Projects\\buku-pms"
+    },
+    {
+        "Kode":  "wifi",
+        "Nama":  "Wi-Fi Netralizer Pro \u0026 Vault",
+        "Klaster":  "Utilitas \u0026 Jaringan",
+        "URL":  "https://ghani-wifi-netralizer.vercel.app/",
+        "Mirror":  "https://wifi.abifernterm.my.id/",
+        "Status":  "OK 200",
+        "LatensiMs":  1282,
+        "Stack":  "Vercel Edge Telemetry",
+        "Folder":  "E:\\Server\\Projects\\wifi-netralizer-webapp"
+    },
+    {
+        "Kode":  "wifiguard",
+        "Nama":  "Wi-Fi Guard Monitor",
+        "Klaster":  "Utilitas \u0026 Jaringan",
+        "URL":  "https://wifi.ghanisyifa.my.id/",
+        "Mirror":  "",
+        "Status":  "OK 200",
+        "LatensiMs":  397,
+        "Stack":  "Cloudflare Pages",
+        "Folder":  "E:\\Server\\Projects\\wifi-guard"
+    },
+    {
+        "Kode":  "tools",
+        "Nama":  "Dev Tools Hub 3-in-1",
+        "Klaster":  "Utilitas \u0026 Jaringan",
+        "URL":  "https://tools.ghanisyifa.my.id/",
+        "Mirror":  "https://dev-tools.pages.dev/",
+        "Status":  "OK 200",
+        "LatensiMs":  763,
+        "Stack":  "Cloudflare Pages",
+        "Folder":  "E:\\Server\\Projects\\dev-tools"
+    },
+    {
+        "Kode":  "porto",
+        "Nama":  "Portofolio Rizqi Ghani Adinata",
+        "Klaster":  "Portofolio \u0026 Personal",
+        "URL":  "https://rizqighaniadinata.my.id/",
+        "Mirror":  "",
+        "Status":  "OK 200",
+        "LatensiMs":  514,
+        "Stack":  "Cloudflare Pages",
+        "Folder":  "E:\\Server\\Projects\\rizqighaniadinata.my.id"
+    },
+    {
+        "Kode":  "link",
+        "Nama":  "Master Hub Bio-Link Resmi",
+        "Klaster":  "Portofolio \u0026 Personal",
+        "URL":  "https://link.rizqighaniadinata.my.id/",
+        "Mirror":  "https://hub-link.pages.dev/",
+        "Status":  "OFFLINE/DNS",
+        "LatensiMs":  115,
+        "Stack":  "Cloudflare Pages + Vercel",
+        "Folder":  "E:\\Server\\Projects\\hub-link"
+    },
+    {
+        "Kode":  "syifa",
+        "Nama":  "Portal Utama Syifa Nur",
+        "Klaster":  "Portofolio \u0026 Personal",
+        "URL":  "https://syifanur.my.id/",
+        "Mirror":  "",
+        "Status":  "OK 200",
+        "LatensiMs":  940,
+        "Stack":  "Cloudflare Pages",
+        "Folder":  "E:\\Server\\Projects\\syifanur"
+    },
+    {
+        "Kode":  "selamanya",
+        "Nama":  "Untuk Syifa (Interaktif \u0026 Musik)",
+        "Klaster":  "Portofolio \u0026 Personal",
+        "URL":  "https://selamanya.syifanur.my.id/",
+        "Mirror":  "https://untuk-syifa.pages.dev/",
+        "Status":  "OK 200",
+        "LatensiMs":  830,
+        "Stack":  "Cloudflare Pages + Web Audio",
+        "Folder":  "E:\\Server\\Projects\\untuk-syifa"
+    },
+    {
+        "Kode":  "demo",
+        "Nama":  "Sandbox React SPA (demo-baru)",
+        "Klaster":  "Sandbox \u0026 Domain",
+        "URL":  "https://demo-baru.pages.dev/",
+        "Mirror":  "https://web-pertama.pages.dev/",
+        "Status":  "OK 200",
+        "LatensiMs":  2570,
+        "Stack":  "React SPA Cloudflare Pages",
+        "Folder":  "E:\\Server\\Projects\\demo-baru"
+    },
+    {
+        "Kode":  "javaina",
+        "Nama":  "Domain JavaIna",
+        "Klaster":  "Sandbox \u0026 Domain",
+        "URL":  "https://javaina.my.id/",
+        "Mirror":  "",
+        "Status":  "OK 200",
+        "LatensiMs":  1150,
+        "Stack":  "Cloudflare DNS",
+        "Folder":  "E:\\Server\\Projects"
+    },
+    {
+        "Kode":  "github",
+        "Nama":  "GitHub ghanisyifanur-analisis",
+        "Klaster":  "Repositori \u0026 Cloud",
+        "URL":  "https://github.com/ghanisyifanur-analisis",
+        "Mirror":  "https://dash.cloudflare.com/4dd2e25ad40bf66eadc0236fcb92b6a6/home",
+        "Status":  "OK 200",
+        "LatensiMs":  1265,
+        "Stack":  "GitHub + Cloudflare",
+        "Folder":  "E:\\Server\\Projects"
+    }
+]
